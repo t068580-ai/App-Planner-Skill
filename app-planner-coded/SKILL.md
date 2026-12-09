@@ -1,6 +1,6 @@
 ---
 name: "app-planner-coded"
-description: Plan a new app from an idea, in three steps - interview the user and write docs/PRD.md, turn it into a milestone build plan in docs/PLAN.md, then write a short CLAUDE.md. Use when the user wants to plan, scope or spec a new app, product or platform, write a PRD, make a build plan, or says "plan my app" or "/app-planner". Writes no code.
+description: Plan a new app from an idea, in three steps - interview the user and write docs/PRD.md, turn it into a milestone build plan in docs/PLAN.md, then write a short CLAUDE.md. Use when the user wants to plan, scope or spec a new app, product or platform, write a PRD, make a build plan, or says "plan my app" or "/app-planner-coded". Writes no code.
 ---
 
 # App Planner
@@ -32,7 +32,7 @@ Write all three documents in **simple English**: short sentences, plain words, t
   - Blocking phone numbers in chat → how users reach each other in an emergency
 - Make the questions fit the user's domain and country. Use real local names: payment methods, places, laws, languages.
 - Before each round, say in one short line what it covers.
-- Read "Other" answers carefully. They often change the design. In DiveShop, "allocate some seats to the app, the rest for walk-ins" replaced all the given options.
+- Read "Other" answers carefully. They often change the design. For example, "keep some seats for walk-in customers and sell the rest in the app" can replace all the given options.
 - **Skipped or "no preference" answers:** don't ask again. Pick the safest sensible default, write it into the PRD marked "(Default — see Open questions)", and list it under Open questions.
 - Usually 4 to 6 rounds. Stop when the hard parts are covered or the user starts skipping, then write the PRD.
 
